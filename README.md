@@ -1,3 +1,7 @@
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/onlyno999/makefun-turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/onlyno999/makefun-turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 # Turkey Trot — The Great Thanksgiving Escape
 
 A complete, original turkey escape game for make.fun's `turkey-run-game-01`
@@ -7,6 +11,8 @@ keyboard and mouse.
 You are a turkey on Thanksgiving morning. The farmer is right behind you,
 the oven is already warm, and the carving knife is out. Run 1000 metres —
 from the farmyard, through the barn, across the kitchen — and get away.
+
+This entry was built for the [turkey-run-game-01 bounty on make.fun](https://make.fun/bounty/turkey-run-game-01).
 
 ## How to play
 
